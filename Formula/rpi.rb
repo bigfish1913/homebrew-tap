@@ -7,17 +7,17 @@
 #   brew tap bigfish1913/tap
 #   brew install rpi
 #
-# Hashes below are for v0.35.0. See packaging/README.md for the refresh procedure.
+# Hashes below are for v0.36.0. See packaging/README.md for the refresh procedure.
 class Rpi < Formula
   desc "Rust-native, library-first coding-agent runtime and terminal CLI"
   homepage "https://rpi.laofu.online/"
-  version "0.35.0"
+  version "0.36.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/bigfish1913/pi-rust/releases/download/v0.35.0/rpi-v0.35.0-aarch64-apple-darwin.tar.gz"
-      sha256 "7914a74879aa90d6ee71e515f62a3cb43f7a4adac88405db44f6ed8334e92fed"
+      url "https://github.com/bigfish1913/pi-rust/releases/download/v0.36.0/rpi-v0.36.0-aarch64-apple-darwin.tar.gz"
+      sha256 "ea1a219088aed6f68d6e9b216f6060d5560ccf4ebb74ba4b1b0e25a9ebca81ff"
     end
     # Intel macOS prebuilt binaries are installed via scripts/install.sh.
     # This formula currently covers Apple silicon on macOS.
@@ -25,12 +25,12 @@ class Rpi < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/bigfish1913/pi-rust/releases/download/v0.35.0/rpi-v0.35.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "c159e0786c6c0854972e77c2f797ee2326c8d0d81f2d00e02603cd407dd16164"
+      url "https://github.com/bigfish1913/pi-rust/releases/download/v0.36.0/rpi-v0.36.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "516706ab058b8922fb935b582ba451118f1110e551b746d6710d9fc2ac3aaa6d"
     end
     on_intel do
-      url "https://github.com/bigfish1913/pi-rust/releases/download/v0.35.0/rpi-v0.35.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "acd6752b1ff35659faef95dad1f639ec41dad4843770181e5b085ba45a960235"
+      url "https://github.com/bigfish1913/pi-rust/releases/download/v0.36.0/rpi-v0.36.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "44204882794b7b4b1f12349b9968a7eec91f21745f20d49f026bebbfe3db5416"
     end
   end
 
