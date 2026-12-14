@@ -17,7 +17,7 @@ class Rpi < Formula
   on_macos do
     on_arm do
       url "https://github.com/bigfish1913/pi-rust/releases/download/v1.2.0/rpi-v1.2.0-aarch64-apple-darwin.tar.gz"
-      sha256 "1d9c6396cce11f8e6abf7ca8dd68df31f0e9f2cdaa5535f087ac75749f90333d"
+      sha256 "dd6df262e58b2c96203275e0087c107ad496c391512b5c146937c5d058cec32f"
     end
     # Intel macOS prebuilt binaries are installed via scripts/install.sh.
     # This formula currently covers Apple silicon on macOS.
@@ -26,11 +26,11 @@ class Rpi < Formula
   on_linux do
     on_arm do
       url "https://github.com/bigfish1913/pi-rust/releases/download/v1.2.0/rpi-v1.2.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "60795c7078f27f96abda4c24420212a538e8ba11f08c08509e98f885497ba26b"
+      sha256 "141ee0afb434e3e7dfbeeaf8e03aa5dac327fbd2d33b2962b8321d6133711f26"
     end
     on_intel do
       url "https://github.com/bigfish1913/pi-rust/releases/download/v1.2.0/rpi-v1.2.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "885472ca090e0e279abd8d7c4d9851999e42981461ae36d40cda1cfbaa994cf4"
+      sha256 "b8fca0642b30fe68ceee40b866390bd3a38ce3ce8c1dc01500bb04df107e236e"
     end
   end
 
